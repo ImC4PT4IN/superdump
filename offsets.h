@@ -4,7 +4,7 @@
 // Auto-generated from rustoffsets.com
 // build_id:  25231061
 // timestamp: 2026-11-25T10:19:30.590957+00:00
-// generated: 2026-12-02T01:31:34.518620+00:00
+// generated: 2026-12-03T06:31:24.188717+00:00
 
 namespace Offsets {
 
